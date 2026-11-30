@@ -102,8 +102,9 @@ img { display: block; max-width: 100%; }
 .project-media figcaption strong { color: #e3e8eb; font-weight: 750; }
 .thesis-project { min-height: 0; }
 .text-project { grid-template-columns: minmax(0, 780px); padding-block: 76px; }
-.supporting-project { grid-template-columns: minmax(0, 680px); padding-block: 52px 24px; }
-.supporting-project .project-copy h3 { font-size: clamp(27px, 2.8vw, 38px); }
+.supporting-project { grid-template-columns: minmax(240px, .65fr) minmax(0, 1.35fr); gap: 64px; align-items: start; padding-block: 52px 24px; }
+.supporting-heading h3 { margin: 12px 0 0; font-size: clamp(27px, 2.8vw, 38px); line-height: 1.12; letter-spacing: -.03em; }
+.supporting-content p { margin: 0; color: #c5cdd3; font-size: 16px; line-height: 1.8; }
 
 .experience-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; padding-top: 38px; border-top: 1px solid var(--line); }
 .experience-lead { margin: 0; max-width: 520px; font-size: clamp(26px, 3vw, 40px); line-height: 1.25; letter-spacing: -.025em; }
@@ -204,6 +205,7 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 28px
   .featured-project { grid-template-columns: 1fr; gap: 16px; padding: 48px 0; }
   .project-copy, .project-media { grid-column: 1; grid-row: auto; }
   .project-media { max-width: 100%; margin-top: 18px; }
+  .supporting-project { grid-template-columns: 1fr; gap: 22px; }
   .thesis-project { min-height: 0; }
   .experience-layout, .direction-layout { grid-template-columns: 1fr; gap: 30px; }
   .readiness-grid { grid-template-columns: 1fr; }
